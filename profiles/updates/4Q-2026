@@ -1,1 +1,2 @@
 move media-gfx/mcomix-lite gui-apps/mcomix-lite
+move x11-misc/spacefm gui-apps/spacefm
