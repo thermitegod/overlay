@@ -17,6 +17,8 @@ else
 	KEYWORDS="~alpha amd64 ~arm ~arm64 ~hppa ~ia64 ~mips ~ppc ~ppc64 ~sparc x86 ~amd64-linux ~x86-linux"
 fi
 
+MESON_MIN_VER="1.7.0"
+
 LICENSE="GPL-3"
 SLOT="0"
 IUSE=""
